@@ -1,10 +1,12 @@
 import { Component } from '@angular/core';
+import { AppRoutingModule } from "./app-routing.module";
 
 @Component({
   selector: 'app-root',
   templateUrl: './app.component.html',
-  styleUrl: './app.component.scss'
+  // template: `<div>Hello ng module</div>`,
+  styleUrl: './app.component.scss',
 })
 export class AppComponent {
-  title = 'first-app-ngmodule';
+  title:string = 'Angular ng module project';
 }
